@@ -1,0 +1,5 @@
+{
+  "name": "AgriAdvisor AI",
+  "description": "AI-powered extension service for West African smallholder farmers, providing crop stress diagnosis and climate-smart planting advice.",
+  "requestFramePermissions": ["camera"]
+}
